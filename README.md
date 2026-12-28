@@ -1,6 +1,7 @@
 # Static Drive
 
 Turns any file into a video of black and white static, and back again. Runs offline.
+Made with claud
 
 ## Setup
 Needs Python 3.8+ and [ffmpeg](https://ffmpeg.org/download.html).
