@@ -1,6 +1,6 @@
 # Static Drive
 
-Turns any file into a video of black and white static, and back again. Runs offline.
+Turns any file into a video of black and white static, and back again. Runs offline. (works with any type of files)
 
 ## Setup
 Needs Python 3.8+ and [ffmpeg](https://ffmpeg.org/download.html).
