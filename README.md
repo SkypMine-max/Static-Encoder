@@ -1,4 +1,4 @@
-[signature.txt](https://github.com/user-attachments/files/36940735/signature.txt)# Static Drive
+# Static Drive
 
 Turns any file into a video of black and white static, and back again. Runs offline.
 
