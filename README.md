@@ -21,8 +21,10 @@ On macOS: `brew install ffmpeg`
 
 # EXAMPLE 
 
-used image: 
+**used image:**
+
 <img width="395" height="506" alt="images" src="https://github.com/user-attachments/assets/9287762d-626d-4108-a224-70af8b5568d0" />
 
-output video:
+**output video:**
+
 https://github.com/user-attachments/assets/c373d237-c455-471c-b346-9d1a5d1c438c
