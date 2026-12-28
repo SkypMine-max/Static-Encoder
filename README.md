@@ -1,4 +1,4 @@
-# Static Drive
+[signature.txt](https://github.com/user-attachments/files/36940735/signature.txt)# Static Drive
 
 Turns any file into a video of black and white static, and back again. Runs offline.
 
@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/c373d237-c455-471c-b346-9d1a5d1c438c
 
 # Signature 
 
------BEGIN PGP SIGNED MESSAGE-----
+[Uploading signature-----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
 d238dd093c8e15355dd32cd33cbadd392f6c560164835a634c602d649498f5b3f2c2c2fdd9c48dede902b43f5cf4ef4e00c2b13aa534b35ef4f662198e6ae3f0de80f6543f0aa34a1767276251552269f185f855dd82d1c1f7045cdb37069fcb28c130d2bb5f74ce9dd7f947d7aa74f5623b1963397a85b72b5f0c647a8df7b9
@@ -51,5 +51,6 @@ c8tzAsJPKS5Cng6dIk8gUI2HvY4Mp9eb2PqWy7jbz/96FtssqejaiEORa1WgOUL8
 FtF3P2pegBobC/eEhqttvAiGnOvpnbROMwPlP8ZQqyEFjnmUTpQ=
 =RnGs
 -----END PGP SIGNATURE-----
+.txt…]()
 
 
