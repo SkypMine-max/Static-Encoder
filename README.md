@@ -72,6 +72,11 @@ No install needed. Open the file in a browser.
 
 https://github.com/user-attachments/assets/c373d237-c455-471c-b346-9d1a5d1c438c
 
+**Output Audio:**
+
+[balls.jpeg.wav](https://github.com/user-attachments/files/36947076/balls.jpeg.wav)
+
+
 ## Signature
 
 - RSA key **20D11F7BF1281F4A14FC5AE72A0A42667FDF5FAC**
