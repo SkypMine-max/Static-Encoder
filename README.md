@@ -18,3 +18,8 @@ On macOS: `brew install ffmpeg`
 - Using a video site as file storage may break its terms and get your account banned. Keep another copy of your files.
 - There is no encryption: anyone with the video can recover the file.
 - Made with Claud
+
+
+<img width="395" height="506" alt="images" src="https://github.com/user-attachments/assets/9287762d-626d-4108-a224-70af8b5568d0" />
+
+https://github.com/user-attachments/assets/c373d237-c455-471c-b346-9d1a5d1c438c
