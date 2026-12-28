@@ -29,8 +29,9 @@ On macOS: `brew install ffmpeg`
 
 https://github.com/user-attachments/assets/c373d237-c455-471c-b346-9d1a5d1c438c
 
-# Signature 
+## Signature 
 
-signed random hex string 
+- RSA key **20D11F7BF1281F4A14FC5AE72A0A42667FDF5FAC**
+- The **signature.asc** can be found as a release to verify the signature
 
 
