@@ -1,7 +1,6 @@
 # Static Drive
 
 Turns any file into a video of black and white static, and back again. Runs offline.
-Made with claud
 
 ## Setup
 Needs Python 3.8+ and [ffmpeg](https://ffmpeg.org/download.html).
@@ -18,3 +17,4 @@ On macOS: `brew install ffmpeg`
 - Videos are many times larger than the original file.
 - Using a video site as file storage may break its terms and get your account banned. Keep another copy of your files.
 - There is no encryption: anyone with the video can recover the file.
+- Made with Claud
