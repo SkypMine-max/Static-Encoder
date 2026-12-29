@@ -11,7 +11,7 @@ Runs offline.
 Run these inside the project folder. Replace `myfile.zip` with your file's name.
 
 ```bash
-cd "Static Encoder"
+cd Static-Encoder-main
 
 # VIDEO
 python3 static_video.py encode myfile.jpg
@@ -30,6 +30,11 @@ python3 static_image.py encode myfile.jpg
 python3 static_image.py decode myfile.jpg.png -o out
 python3 static_image.py encode -p password myfile.jpg
 python3 static_image.py decode -p password myfile.jpg.png -o out
+
+# PHOTO, BLACK AND WHITE (small files only)
+python3 static_image.py encode --bw note.txt
+python3 static_image.py encode --bw -p password note.txt
+python3 static_image.py decode note.txt.png -o out-bw
 
 # AUDIO EXTRAS
 python3 static_audio.py encode --tough note.txt
@@ -77,20 +82,59 @@ A forgotten passphrase cannot be recovered. The default output name still contai
 
 ## Picture mode
 
-Turns any file (video, audio or anything else) into a PNG of colored static. Keep the PNG exactly as it is: send it as a file, and do not screenshot, resize or convert it.
+Turns any file into a PNG of static. There are two kinds. `decode` works out which one it has.
+
+| | Colour (default) | Black and white (`--bw`) |
+|---|---|---|
+| Best for | Big files | Tiny files |
+| Screenshot | No | Yes, if small enough |
+| JPEG or resized | No | Usually, if the squares stay clear |
+| Error correction | No | Yes |
+| 73 MB file | About 4,950 x 4,950 | Not possible |
+
+### Colour
 
 ```bash
 python3 static_image.py encode -p password clip.mp4
 python3 static_image.py decode -p password clip.mp4.png -o out
 ```
 
-A wrong passphrase shows an error and still writes a file, but it is junk that will not open.
+Send it as a file. Do not screenshot, resize, crop, filter or convert it to JPEG. A PNG or WebP that was re-saved **without losing any pixels** still decodes.
+
+### Black and white
+
+```bash
+python3 static_image.py encode --bw note.txt
+python3 static_image.py decode screenshot.png -o out-bw
+```
+
+For screenshots:
+
+- Capture the whole picture, including its white edge.
+- Keep it straight, with nothing covering it.
+- Keep it large on screen: at least 3 screen pixels per square.
+
+### Black and white limits
+
+| File size | Picture size (approx.) | Screenshot? |
+|---|---|---|
+| 500 bytes | 370 x 370 | Yes |
+| 5 KB | 920 x 920 | Yes, on a large enough screen |
+| 20 KB | 1,770 x 1,770 | Unlikely, too big to show at full size |
+| 100 KB | 3,890 x 3,890 | No, share the file |
+| Over 300 KB | Refused | Use colour or video |
+
+- **Why so small:** each square holds 1 bit and takes 16 pixels. A colour pixel holds 3 bytes.
+- **Why there is a cap:** the whole picture is built in memory. A 73 MB file would need a picture of about 104,000 x 104,000 pixels and roughly 80 GB of memory.
+- The cap is `BW_MAX` in `static_image.py`. Raising it does not make big pictures practical.
+- The sizes above were tested with simulated screenshots, not on a real screen.
 
 ## Setup
 
 - Python 3.8+. No Python packages to install.
 - [ffmpeg](https://ffmpeg.org/download.html) for video, and for decoding MP3 or other audio formats. On macOS: `brew install ffmpeg`
 - Keep the three `.py` files in the same folder.
+- To decode WebP or JPEG pictures, macOS needs nothing extra. Elsewhere, install ffmpeg.
 
 ## Good to know
 
