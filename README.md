@@ -11,18 +11,40 @@ Runs offline.
 Run these inside the project folder. Replace `myfile.zip` with your file's name.
 
 ```bash
-# VIDEO: encode, then decode
-python3 static_video.py encode myfile.zip                  # makes myfile.zip.mp4
-mkdir -p out-video
-python3 static_video.py decode myfile.zip.mp4 -o out-video
+cd "Static Encoder"
 
-# AUDIO: encode, then decode
-python3 static_audio.py encode myfile.zip                  # makes myfile.zip.wav
-python3 static_audio.py decode myfile.zip.wav -o out-audio
+# VIDEO
+python3 static_video.py encode myfile.jpg
+python3 static_video.py decode myfile.jpg.mp4 -o out
+python3 static_video.py encode -p password myfile.jpg
+python3 static_video.py decode -p password myfile.jpg.mp4 -o out
 
-# AUDIO, tough mode: for noise and microphones
-python3 static_audio.py encode note.txt --tough            # makes note.txt.wav
-python3 static_audio.py decode note.txt.wav -o out-tough
+# AUDIO
+python3 static_audio.py encode myfile.jpg
+python3 static_audio.py decode myfile.jpg.wav -o out
+python3 static_audio.py encode -p password myfile.jpg
+python3 static_audio.py decode -p password myfile.jpg.wav -o out
+
+# PHOTO
+python3 static_image.py encode myfile.jpg
+python3 static_image.py decode myfile.jpg.png -o out
+python3 static_image.py encode -p password myfile.jpg
+python3 static_image.py decode -p password myfile.jpg.png -o out
+
+# AUDIO EXTRAS
+python3 static_audio.py encode --tough note.txt
+python3 static_audio.py encode --copies 3 note.txt
+python3 static_audio.py decode take1.wav take2.wav -o out
+
+# CHOOSE THE OUTPUT NAME
+python3 static_video.py encode myfile.jpg -o static.mp4
+python3 static_audio.py encode myfile.jpg -o static.wav
+python3 static_image.py encode myfile.jpg -o static.png
+
+# HELP
+python3 static_video.py --help
+python3 static_audio.py --help
+python3 static_image.py --help
 ```
 
 Decoding will not overwrite a file that already exists. Use a new output folder.
